@@ -8,9 +8,11 @@ import { Component } from '@angular/core';
 })
 export class CalculaMedia {
   protected mediaParcial: number | undefined
+  protected mediaFinal: number | undefined
   
   constructor() {
     this.mediaParcial = undefined
+    this.mediaFinal = 0
   }
   
 
@@ -18,5 +20,9 @@ export class CalculaMedia {
                        b3: number, b4: number) {
       this.mediaParcial = 
         (b1 * 2 + b2 * 2 + b3 * 3 + b4 * 3) / 10
+  }
+
+  calculaNotaFinal(notaFinal: number, nota: number){
+    this.mediaFinal = (notaFinal + nota)/2;
   }
 }

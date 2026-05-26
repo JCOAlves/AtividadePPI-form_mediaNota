@@ -1,0 +1,53 @@
+form{
+    width: 80%;
+    max-width: 600px;
+    background-color: pink;
+    margin: 30px auto;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+label{
+    display: flex;
+    font-size: large;
+    padding: 3px 0px;
+}
+
+.caixa-input{
+    width: 100%;
+    max-width: 400px;
+}
+
+input{
+    width: 100%;
+    height: 25px;
+    padding: 3px;
+    border: solid 1px gray;
+    border-radius: 5px;
+}
+
+input[type="button"]{
+    padding: 5px;
+    width: 90px;
+    height: 25px;
+    font-weight: bolder;
+    background-color: lightgray;
+    border: solid 1px gray
+}
+
+.caixa-resposta{
+   text-align: center;
+   font-size: 30px;
+   background-color: white;
+   padding: 25px;
+   height: min-content;
+   border-radius: 10px;
+   width: 100%;
+   max-width: 355px;
+}
